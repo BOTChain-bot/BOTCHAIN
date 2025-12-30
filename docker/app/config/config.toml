@@ -1,0 +1,127 @@
+[Eth]
+NetworkId = 698
+SyncMode = "full"
+DisablePeerTxBroadcast = false
+EVNNodeIDsToAdd = []
+EVNNodeIDsToRemove = []
+EthDiscoveryURLs = []
+SnapDiscoveryURLs = []
+BscDiscoveryURLs = []
+NoPruning = false
+NoPrefetch = false
+DirectBroadcast = false
+DisableSnapProtocol = false
+RangeLimit = false
+JournalFileEnabled = false
+DatabaseCache = 512
+DatabaseFreezer = ""
+PruneAncientData = false
+TrieCleanCache = 256
+TrieDirtyCache = 256
+TrieTimeout = 3600000000000
+SnapshotCache = 0
+TriesInMemory = 128
+TriesVerifyMode = "local"
+Preimages = false
+FilterLogCacheSize = 0
+EnablePreimageRecording = false
+VMTrace = ""
+VMTraceJsonConfig = ""
+RPCGasCap = 0
+RPCEVMTimeout = 0
+RPCTxFeeCap = 0e+00
+BlobExtraReserve = 0
+
+[Eth.Miner]
+GasFloor = 0
+GasCeil = 35000000
+GasPrice = 1000000000
+Recommit = 10000000000
+VoteEnable = false
+DisableVoteAttestation = false
+
+[Eth.Miner.Mev]
+Enabled = true
+GreedyMergeTx = true
+BuilderFeeCeil = "0"
+SentryURL = ""
+ValidatorCommission = 1000
+
+[[Eth.Miner.Mev.Builders]]
+Address = "0x04d63abcd2b9b1baa327f2dda0f873f197ccd186"
+URL = ""
+
+[Eth.TxPool]
+Locals = []
+NoLocals = true
+Journal = "transactions.rlp"
+Rejournal = 3600000000000
+PriceLimit = 1000000000
+PriceBump = 10
+AccountSlots = 16
+GlobalSlots = 4096
+AccountQueue = 64
+GlobalQueue = 1024
+OverflowPoolSlots = 0
+Lifetime = 10800000000000
+ReannounceTime = 0
+
+[Eth.BlobPool]
+Datadir = ""
+Datacap = 0
+PriceBump = 0
+
+[Eth.GPO]
+Blocks = 0
+Percentile = 0
+MaxHeaderHistory = 0
+MaxBlockHistory = 0
+
+[Node]
+DataDir = ""
+InsecureUnlockAllowed = true
+EnableEVNFeatures = true
+EnableQuickBlockFetching = true
+IPCPath = "geth.ipc"
+HTTPHost = "127.0.0.1"
+HTTPPort = 8545
+HTTPVirtualHosts = ["*"]
+HTTPModules = ["eth", "mev", "net", "web3", "txpool", "parlia", "debug"]
+WSHost = "0.0.0.0"
+WSPort = 8545
+WSModules = []
+
+[Node.P2P]
+MaxPeers = 50
+NoDiscovery = false
+BootstrapNodes = [
+"enode://f4f794e40c53df81421925ac7f6d931553fd86f2d218e35dfa206f6b8367bf07ab4f73f7ef0cc61c3e5bfb5325d01162f4e4e8c3370894e6a13005e2783bf85a@10.234.99.70:30311",
+"enode://944a29237fc878396f751826caaec67885e510c7ac141b6a5a94f844a74dd88d6c06bbe1f160357a7284070bce125e4042f4d47433996d4c4349c123547373e4@10.234.99.172:30312",
+"enode://cf148ee1105c03632977806b6303f9ff2d6df5160eb6fe1e1daad4af490fd176a777901fd2e8e28426fbede3a7a66d37590985b2adda5b0b4118fed73bbd2fd7@10.234.99.163:30313",
+"enode://3b7738729becf7518db190f6be4ee9c290cff50a352b1f13585b9e7722612b3eadf492f12633f2d8da565e641aa0f1d5fb861bf32124d6147c2966327f64a9b7@10.234.99.75:30314"
+]
+StaticNodes = []
+TrustedNodes = []
+ListenAddr = ":30311"
+DiscAddr = ""
+EnableMsgEvents = false
+PeerFilterPatterns = []
+
+[Node.HTTPTimeouts]
+ReadTimeout = 30000000000
+ReadHeaderTimeout = 0
+WriteTimeout = 30000000000
+IdleTimeout = 120000000000
+
+[Node.LogConfig]
+FileRoot = ""
+FilePath = "bsc.log"
+MaxBytesSize = 10485760
+Level = "info"
+MaxBackups = 1000
+TimeFormat = "01-02|15:04:05.000"
+
+[FakeBeacon]
+Enable = false
+Addr = ""
+Port = 0

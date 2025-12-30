@@ -1,0 +1,49 @@
+networks:
+  chain_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16
+
+services:
+  validator_node:
+    image: bohr_chain
+    container_name: validator_node
+    networks:
+      chain_net:
+        ipv4_address: 172.20.0.1
+    restart: always
+    environment:
+      # ---- 路径与基础参数 ----
+      BASE_DIR: "/data/app"
+      DATA_DIR: "/data/app/node"
+      BIN_DIR: "/data/chain/bin"
+      KEYS_DIR: "/data/app/keys"
+      # ---- 节点相关类型 ----
+      DB_ENGINE: "pebble"
+      #      DB_ENGINE: leveldb
+      GC_MODE: "full"
+      STATE_SCHEME: "hash"
+      SYNC_MODE: "full"
+      PASSWORD: "db4847e6338423"
+      # ---- API 相关 ----
+      HTTP_PORT: "8545"
+      WS_PORT: "8546"
+      P2P_PORT: "30303"
+      METRICS_PORT: "6060"
+      PPROF_PORT: "7070"
+      HTTP_API: "eth,net,web3,debug,txpool,trace,parlia"
+      WS_API: "eth,net,web3,debug,txpool,trace,parlia"
+      # ---- 矿工参数 ----
+      MINER_GAS_PRICE: "7110504285714"
+      MINER_GAS_LIMIT: "100000000"
+      VALIDATOR_INDEX: "001"
+    volumes:
+      - ./app:/data/app
+    ports:
+      - "8545:8545"   # HTTP RPC
+      - "8546:8546"   # WS RPC
+      - "30303:30303" # P2P TCP
+      - "30303:30303/udp" # P2P UDP
+
+    command: [ "bash", "-c", "/data/app/node_validator_start.sh" ]
