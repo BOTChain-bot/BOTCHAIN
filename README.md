@@ -8,6 +8,16 @@ This repository contains the integrated canonical AI Agent Skills registry, whic
 
 The skills are located in the [skills/](skills/) directory.
 
+### ⚡ Loading Skills
+
+You can load these skills directly into your AI coding assistant (such as Cursor, Claude Code, or Gemini CLI) for zero-hallucination context injection:
+
+* **Local Import**: Point your coding assistant to the local `skills/` directory.
+* **Global Installation**:
+  ```bash
+  npx skills add https://github.com/blockchainBard101/botchain-skills.git
+  ```
+
 ### Directory of Skills
 
 Load these specific sub-skills depending on the task:
