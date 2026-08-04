@@ -1,0 +1,25 @@
+{
+  "name": "botchain-skills",
+  "version": "1.0.0",
+  "description": "Canonical AI Agent Skills for BOT Chain developers",
+  "main": "index.js",
+  "scripts": {
+    "lint": "node scripts/lint-skills.js",
+    "build:manifest": "node scripts/generate-manifest.js",
+    "test": "npm run lint"
+  },
+  "keywords": [
+    "botchain",
+    "ai-agent",
+    "skills",
+    "solidity",
+    "hardhat",
+    "web3"
+  ],
+  "author": "BotChain Community",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
