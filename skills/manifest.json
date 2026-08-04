@@ -1,0 +1,107 @@
+{
+  "name": "botchain-skills",
+  "description": "Canonical AI Agent Skills registry for BOT Chain L1 development",
+  "updatedAt": "2026-08-03T23:56:59.748Z",
+  "skills": [
+    {
+      "slug": "aidid",
+      "path": "skills/aidid/SKILL.md",
+      "metadataPath": "skills/aidid/package.json"
+    },
+    {
+      "slug": "api",
+      "path": "skills/api/SKILL.md",
+      "metadataPath": "skills/api/package.json"
+    },
+    {
+      "slug": "backend",
+      "path": "skills/backend/SKILL.md",
+      "metadataPath": "skills/backend/package.json"
+    },
+    {
+      "slug": "botchain-core",
+      "path": "skills/botchain-core/SKILL.md",
+      "metadataPath": "skills/botchain-core/package.json"
+    },
+    {
+      "slug": "bridge",
+      "path": "skills/bridge/SKILL.md",
+      "metadataPath": "skills/bridge/package.json"
+    },
+    {
+      "slug": "cli",
+      "path": "skills/cli/SKILL.md",
+      "metadataPath": "skills/cli/package.json"
+    },
+    {
+      "slug": "debugging",
+      "path": "skills/debugging/SKILL.md",
+      "metadataPath": "skills/debugging/package.json"
+    },
+    {
+      "slug": "depin",
+      "path": "skills/depin/SKILL.md",
+      "metadataPath": "skills/depin/package.json"
+    },
+    {
+      "slug": "deployment",
+      "path": "skills/deployment/SKILL.md",
+      "metadataPath": "skills/deployment/package.json"
+    },
+    {
+      "slug": "dex",
+      "path": "skills/dex/SKILL.md",
+      "metadataPath": "skills/dex/package.json"
+    },
+    {
+      "slug": "frontend",
+      "path": "skills/frontend/SKILL.md",
+      "metadataPath": "skills/frontend/package.json"
+    },
+    {
+      "slug": "governance",
+      "path": "skills/governance/SKILL.md",
+      "metadataPath": "skills/governance/package.json"
+    },
+    {
+      "slug": "oracle",
+      "path": "skills/oracle/SKILL.md",
+      "metadataPath": "skills/oracle/package.json"
+    },
+    {
+      "slug": "rwa",
+      "path": "skills/rwa/SKILL.md",
+      "metadataPath": "skills/rwa/package.json"
+    },
+    {
+      "slug": "sdk",
+      "path": "skills/sdk/SKILL.md",
+      "metadataPath": "skills/sdk/package.json"
+    },
+    {
+      "slug": "security",
+      "path": "skills/security/SKILL.md",
+      "metadataPath": "skills/security/package.json"
+    },
+    {
+      "slug": "smart-contracts",
+      "path": "skills/smart-contracts/SKILL.md",
+      "metadataPath": "skills/smart-contracts/package.json"
+    },
+    {
+      "slug": "staking",
+      "path": "skills/staking/SKILL.md",
+      "metadataPath": "skills/staking/package.json"
+    },
+    {
+      "slug": "testing",
+      "path": "skills/testing/SKILL.md",
+      "metadataPath": "skills/testing/package.json"
+    },
+    {
+      "slug": "wallet",
+      "path": "skills/wallet/SKILL.md",
+      "metadataPath": "skills/wallet/package.json"
+    }
+  ]
+}
